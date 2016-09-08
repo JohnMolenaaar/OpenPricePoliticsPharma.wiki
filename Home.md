@@ -1,6 +1,6 @@
 Welcome to the Open-HealthCare-Price-Politics-Pharma wiki!
 
-This GitHub page is dedicated to explore WEIRD ISSUES regarding global medicine prices / health care costs. After all, Big Pharma and all other medical suppliers are selling their chemicals and machines globally; hence the only differentiating factor can be pinpointed to either the "local health care system" or blatant "theft". 
+This GitHub page is dedicated to exploring WEIRD issues (with most probably obscured causes) regarding global medicine prices / health care costs. After all, Big Pharma and all other medical suppliers are selling their chemicals and machines globally; hence the only differentiating factor can be pinpointed to either the "local health care system" or blatant "theft". 
 
 Governments (e.g. The Netherlands) are f&*king with their nationals by stating that healthcare costs based on a free market mechanism are "healthy". Pun intended.
 
@@ -22,6 +22,6 @@ Question: If it is health CARE, why is there a necessity for a margin on most pr
 
 Fact 7: - to follow as soon I can publish - 
 
-<B>I would like to get into contact with people around the globe to build a database in which we store & explore these costs worldwide.<B\>
+<B>I would like to get into contact with people around the globe to build a database in which we store & explore these costs worldwide, leading to open data on obscured causes.<B\>
 
 
