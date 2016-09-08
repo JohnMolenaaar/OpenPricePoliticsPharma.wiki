@@ -1,10 +1,10 @@
-Welcome to the Open-Price-Politics-Pharma wiki!
+Welcome to the Open-HealthCare-Price-Politics-Pharma wiki!
 
 This GitHub page is dedicated to explore WEIRD ISSUES regarding global medicine prices / health care costs. After all, Big Pharma and all other medical suppliers are selling their chemicals and machines globally; hence the only differentiating factor can be pinpointed to either the "local health care system" or blatant "theft". 
 
 Governments (e.g. The Netherlands) are f&*king with their nationals by stating that healthcare costs based on a free market mechanism are "healthy". Pun intended.
 
-Fact 1: Company x produces Duratears in plastic bottles of 10 ml. This stuff gets shipped to over 120 countries.
+Fact 1: Company Alcon produces Oculotect / Duratears in plastic bottles of 10 ml. This stuff gets shipped almost globally and also in produced locally in several countries all over the world.
 
 Fact 2: The costs for this bottle for 1 patient in The Netherlands are approx US$ 45 (GPs visit US$ 25 + pharmacy US$ 20).
 
