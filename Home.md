@@ -20,8 +20,8 @@ Fact 6: paracetamol its production costs are roughly speaking 1 eurocent per 100
 
 Question: If it is health CARE, why is there a necessity for a margin on most products that exceeds 90%? CARE means we care for others, not that we want to rob them. 
 
-Fact 7: <to follow as soon I can publish>
+Fact 7: - to follow as soon I can publish - 
 
-I would like to get into contact with people around the globe to build a database in which we store & explore these costs worldwide.
+<B>I would like to get into contact with people around the globe to build a database in which we store & explore these costs worldwide.<B\>
 
 
