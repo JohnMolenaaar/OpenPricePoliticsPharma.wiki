@@ -2,7 +2,7 @@ Welcome to the Open-Price-Politics-Pharma wiki!
 
 This GitHub page is dedicated to explore WEIRD ISSUES regarding global medicine prices / health care costs. After all, Big Pharma and all other medical suppliers are selling their chemicals and machines globally; hence the only differentiating factor can be pinpointed to either the "local health care system" or blatant "theft". 
 
-Governments (e.g. The Netherlands) are f&*king with their nationals by stating that healthcare costs based of a free market are "healthy". Pun intended.
+Governments (e.g. The Netherlands) are f&*king with their nationals by stating that healthcare costs based on a free market mechanism are "healthy". Pun intended.
 
 Fact 1: Company x produces Duratears in plastic bottles of 10 ml. This stuff gets shipped to over 120 countries.
 
