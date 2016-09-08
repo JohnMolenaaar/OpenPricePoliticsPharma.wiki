@@ -4,7 +4,7 @@ This GitHub page is dedicated to exploring WEIRD issues (with most probably obsc
 
 Governments (e.g. The Netherlands) are f&*king with their nationals by stating that healthcare costs based on a free market mechanism are "healthy". Pun intended.
 
-Fact 1: Company Alcon produces Oculotect / Duratears in plastic bottles of 10 ml. This stuff gets shipped almost globally and also in produced locally in several countries all over the world.
+Fact 1: Company Alcon produces Oculotect / Duratears in plastic bottles of 10 ml. This stuff gets shipped almost globally and also is produced locally in several countries all over the world.
 
 Fact 2: The costs for this bottle for 1 patient in The Netherlands are approx US$ 45 (GPs visit US$ 25 + pharmacy US$ 20).
 
